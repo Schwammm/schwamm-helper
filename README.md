@@ -15,8 +15,8 @@
 
 <div align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1500&color=3B82F6&center=true&vCenter=true&width=150&lines=1.1.1%E2%80%8B"
-    alt="1.1.1"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1500&color=3B82F6&center=true&vCenter=true&width=150&lines=1.1.2%E2%80%8B"
+    alt="1.1.2"
   />
 </div>
 
@@ -48,12 +48,16 @@ npm  i  @whiskeysockets/baileys  schwamm-helper
 
 ## Changelog
 
-### 1.1.0
-- updated full README
+### 1.1.2
+
+- fixed index
 
 ### 1.1.1
 
 - fixed checks
+
+### 1.1.0
+- updated full README
 
 ## Table of Contents
 
